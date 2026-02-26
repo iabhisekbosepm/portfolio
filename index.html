@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhisek Bose | Gen AI | LLMOps | AI Engineer</title>
+  <meta name="description" content="Abhisek Bose builds production-ready GenAI systems using agentic AI, hybrid RAG, model routing, and LLMOps reliability controls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: {
+              400: '#7b84ff',
+              500: '#5b64ff',
+              600: '#4c53ff'
+            }
+          },
+          boxShadow: {
+            glow: '0 18px 45px rgba(91, 100, 255, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+
+    .grid-bg-dark {
+      background:
+        radial-gradient(560px 380px at 78% 20%, rgba(76, 83, 255, 0.22), transparent 72%),
+        radial-gradient(520px 360px at 8% 94%, rgba(15, 148, 126, 0.18), transparent 74%),
+        repeating-linear-gradient(to right, transparent 0, transparent 51px, rgba(122, 138, 194, 0.12) 52px),
+        repeating-linear-gradient(to bottom, transparent 0, transparent 51px, rgba(122, 138, 194, 0.12) 52px),
+        #07080d;
+    }
+
+    .grid-bg-contact {
+      background:
+        radial-gradient(520px 360px at 52% 78%, rgba(76, 83, 255, 0.24), transparent 74%),
+        repeating-linear-gradient(to right, transparent 0, transparent 51px, rgba(122, 138, 194, 0.1) 52px),
+        repeating-linear-gradient(to bottom, transparent 0, transparent 51px, rgba(122, 138, 194, 0.1) 52px),
+        #07080d;
+    }
+
+    .chip {
+      border: 1px solid rgb(203 213 225);
+      border-radius: 9999px;
+      padding: 0.25rem 0.625rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgb(71 85 105);
+      background: rgb(241 245 249);
+      white-space: nowrap;
+    }
+
+    .modal-scrollbar::-webkit-scrollbar { width: 10px; }
+    .modal-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased">
+  <div class="bg-blue-950 border-b border-blue-900/60 text-blue-100 text-xs sm:text-sm text-center py-2 px-4">
+    Building production-ready AI systems that deliver real business impact →
+  </div>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/90 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between gap-6">
+        <a href="#about-me" class="text-white font-semibold tracking-tight">Abhisek Bose</a>
+        <nav>
+          <ul class="flex items-center gap-1 sm:gap-2 text-sm text-slate-300" id="menu">
+            <li><a class="px-3 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition" href="#work">Work</a></li>
+            <li><a class="px-3 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition" href="#portfolio">Builds</a></li>
+            <li><a class="px-3 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition" href="#skills">Skills</a></li>
+            <li><a class="px-3 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="#contact" class="hidden sm:inline-flex border border-slate-500/60 rounded-full px-4 py-2 text-sm text-white hover:bg-white/10 transition">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about-me" class="grid-bg-dark border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14 sm:py-20 lg:py-24 min-h-[82vh] flex items-center">
+        <div class="grid lg:grid-cols-2 gap-10 xl:gap-14 items-center w-full">
+          <div>
+            <p class="text-slate-300 text-sm sm:text-base mb-4 flex items-center gap-2">
+              <span class="size-2 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,0.2)]"></span>
+              Gen AI | LLMOps | AI Engineer
+            </p>
+            <h1 class="text-white font-black tracking-tight leading-[0.95] text-5xl sm:text-6xl xl:text-7xl">
+              Building<br />Production-Ready<br /><span class="text-accent-500">AI Systems.</span>
+            </h1>
+            <div class="flex flex-wrap gap-2 mt-6">
+              <span class="chip !bg-slate-800 !border-slate-600 !text-slate-200">Agentic AI</span>
+              <span class="chip !bg-slate-800 !border-slate-600 !text-slate-200">Hybrid RAG</span>
+              <span class="chip !bg-slate-800 !border-slate-600 !text-slate-200">Model Routing</span>
+              <span class="chip !bg-slate-800 !border-slate-600 !text-slate-200">LLMOps Reliability</span>
+            </div>
+            <p class="text-slate-300 mt-6 max-w-2xl text-base sm:text-lg leading-relaxed">
+              I design and ship agentic AI products with robust architecture, hybrid retrieval,
+              tool orchestration, and LLMOps controls for reliability, cost, and scale.
+              PM strategy plus hands-on builder execution from prototype to production rollout.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-7">
+              <a href="#portfolio" class="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-accent-500 to-accent-600 shadow-glow text-white px-6 py-3 font-semibold">View Projects</a>
+              <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-slate-500 bg-slate-700/20 text-slate-100 px-6 py-3 font-semibold hover:bg-slate-700/35 transition">Contact Me</a>
+            </div>
+            <p class="mt-8 text-xs uppercase tracking-[0.18em] text-slate-500 font-semibold">Previously At</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="chip !bg-slate-900/70 !border-slate-700 !text-slate-300">Codeclouds</span>
+              <span class="chip !bg-slate-900/70 !border-slate-700 !text-slate-300">Tier5</span>
+              <span class="chip !bg-slate-900/70 !border-slate-700 !text-slate-300">Arodek</span>
+              <span class="chip !bg-slate-900/70 !border-slate-700 !text-slate-300">Kutchina</span>
+            </div>
+          </div>
+
+          <figure class="justify-self-center lg:justify-self-end w-full max-w-[420px] rounded-3xl overflow-hidden border border-slate-600/70 shadow-2xl bg-slate-900">
+            <img src="Abhisek%20Bose.png" alt="Abhisek Bose portrait" class="w-full h-full object-cover" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="numbers" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">By the Numbers</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">14+ years. Measurable AI product impact.</h2>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 border border-slate-300 rounded-2xl overflow-hidden">
+          <article class="p-6 sm:p-8 bg-white/60 xl:col-span-2 border-b xl:border-r border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">$6M+</p>
+            <p class="text-accent-600 font-bold mt-2">GMV in Year 1</p>
+            <p class="text-slate-600 mt-1">Scaled an AI-augmented checkout SaaS to 15 enterprise merchants.</p>
+          </article>
+          <article class="p-6 sm:p-8 bg-white/60 border-b border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">$2.4M+</p>
+            <p class="text-accent-600 font-bold mt-2">ARR Influence</p>
+            <p class="text-slate-600 mt-1">Drove SaaS + transaction pricing outcomes with 110% NRR.</p>
+          </article>
+          <article class="p-6 sm:p-8 bg-white/60 border-b md:border-r border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">50+</p>
+            <p class="text-accent-600 font-bold mt-2">Experiments Run</p>
+            <p class="text-slate-600 mt-1">A/B and analytics loops across checkout and growth workflows.</p>
+          </article>
+          <article class="p-6 sm:p-8 bg-white/60 border-b xl:border-b-0 xl:border-r border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">40%</p>
+            <p class="text-accent-600 font-bold mt-2">Conversion Lift</p>
+            <p class="text-slate-600 mt-1">Checkout conversion improvement through rapid product iteration.</p>
+          </article>
+          <article class="p-6 sm:p-8 bg-white/60 border-b md:border-b-0 border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">30%</p>
+            <p class="text-accent-600 font-bold mt-2">Chargebacks Reduced</p>
+            <p class="text-slate-600 mt-1">AI-enhanced fraud protection with safety and reliability guardrails.</p>
+          </article>
+          <article class="p-6 sm:p-8 bg-white/60 xl:col-span-3 border-t border-slate-300">
+            <p class="text-5xl sm:text-6xl font-black tracking-tight text-slate-900">12+</p>
+            <p class="text-accent-600 font-bold mt-2">AI Systems Built</p>
+            <p class="text-slate-600 mt-1">Production systems across agentic AI, hybrid RAG, routing, and model training pipelines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">Experience</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">Where I&apos;ve shipped.</h2>
+
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <article class="rounded-2xl border border-accent-200 bg-white/70 p-6 sm:p-7 shadow-sm">
+            <div class="flex flex-wrap gap-3 items-center mb-3">
+              <span class="chip !border-accent-200 !bg-accent-100 !text-accent-700 !font-bold">Current</span>
+              <span class="text-slate-500 font-semibold">Sep 2024 — Present</span>
+            </div>
+            <h3 class="text-slate-900 text-4xl sm:text-5xl font-black tracking-tight leading-[1.02]">Codeclouds IT Solutions</h3>
+            <p class="text-accent-600 text-2xl font-bold mt-2">Product Manager</p>
+            <p class="text-slate-600 mt-1">India / Global Teams</p>
+            <p class="mt-4 border-l-4 border-slate-200 pl-4 italic text-slate-600">0-to-1 AI-augmented commerce and operations products with production-grade reliability and measurable business outcomes.</p>
+            <ul class="mt-4 space-y-2 text-slate-700 text-lg leading-relaxed list-disc pl-5 marker:text-accent-500">
+              <li>Led AI-augmented custom checkout SaaS to product-market fit with 15 enterprise merchants and $6M+ GMV in year one.</li>
+              <li>Contributed to $2.4M+ ARR and 110% net revenue retention through SaaS + transaction pricing strategy.</li>
+              <li>Drove 50+ experiments with 40% conversion lift, 25% AOV gain, and 35% cart-abandonment reduction.</li>
+              <li>Integrated AI fraud protection to reduce chargebacks by 30% while maintaining 99.9% uptime standards.</li>
+              <li>Shipped LLM-powered recruitment workflows with PII masking, 35% parsing accuracy lift, and 40% faster onboarding.</li>
+            </ul>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 sm:p-7 shadow-sm">
+            <div class="flex flex-wrap gap-3 items-center mb-3">
+              <span class="chip !border-accent-200 !bg-accent-100 !text-accent-700 !font-bold">Growth</span>
+              <span class="text-slate-500 font-semibold">Jul 2019 — Aug 2024</span>
+            </div>
+            <h3 class="text-slate-900 text-4xl sm:text-5xl font-black tracking-tight leading-[1.02]">Tier5 Technologies</h3>
+            <p class="text-accent-600 text-2xl font-bold mt-2">Senior Product Manager</p>
+            <p class="text-slate-600 mt-1">India</p>
+            <p class="mt-4 border-l-4 border-slate-200 pl-4 italic text-slate-600">Built CRM and organic marketing products with AI-enabled support workflows and outcome-led delivery.</p>
+            <ul class="mt-4 space-y-2 text-slate-700 text-lg leading-relaxed list-disc pl-5 marker:text-accent-500">
+              <li>Identified and shaped a $5B+ TAM opportunity across CRM and organic marketing product lines.</li>
+              <li>Defined product vision, GTM strategy, and OKRs to align engineering, UX, and commercial teams.</li>
+              <li>Designed and shipped a RAG-based customer support assistant improving CSAT by 15%.</li>
+              <li>Reduced churn by 10% while owning end-to-end lifecycle for products including Friender and Chirply.</li>
+            </ul>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 sm:p-7 shadow-sm lg:col-span-2">
+            <div class="flex flex-wrap gap-3 items-center mb-3">
+              <span class="chip !border-accent-200 !bg-accent-100 !text-accent-700 !font-bold">Enterprise</span>
+              <span class="text-slate-500 font-semibold">Aug 2017 — Jun 2019</span>
+            </div>
+            <h3 class="text-slate-900 text-4xl sm:text-5xl font-black tracking-tight leading-[1.02]">Arodek Technologies</h3>
+            <p class="text-accent-600 text-2xl font-bold mt-2">Principal Consultant Lead</p>
+            <p class="text-slate-600 mt-1">India</p>
+            <p class="mt-4 border-l-4 border-slate-200 pl-4 italic text-slate-600">Delivered large-scale B2B CRM capabilities by combining product strategy, consulting, and technical execution.</p>
+            <ul class="mt-4 grid lg:grid-cols-2 gap-2 text-slate-700 text-lg leading-relaxed list-disc pl-5 marker:text-accent-500">
+              <li>Drove $15M+ revenue in the first year from two major CRM feature launches.</li>
+              <li>Led cross-functional delivery across 15 engineers, 3 UX designers, and sales stakeholders.</li>
+              <li>Improved product quality by 15% via OKR-led prioritization and roadmap governance.</li>
+              <li>Improved project profitability by 60% through technical pre-sales consulting and scope clarity.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">Portfolio</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">Case studies that show the work.</h2>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          <article class="rounded-2xl border border-accent-200 bg-white/70 p-6 flex flex-col shadow-sm xl:col-span-2">
+            <div class="flex justify-between items-start gap-3">
+              <p class="text-accent-600 uppercase tracking-wider text-sm font-bold">Compliance Brain</p>
+              <span class="text-slate-400 text-2xl">›</span>
+            </div>
+            <h3 class="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 mt-1">CortexBrain</h3>
+            <p class="mt-2 text-slate-600">Auditable, self-correcting enterprise AI knowledge system built for compliance-heavy environments.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="chip">Audit-ready AI</span><span class="chip">Confidence gating</span><span class="chip">Versioned corrections</span>
+            </div>
+            <div class="mt-auto pt-5 border-t border-slate-200">
+              <button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="cortexbrain">Read case study</button>
+            </div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">AgRAG</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">Agentic RAG Chatbot</h3>
+            <p class="mt-2 text-slate-600">Multimodal enterprise RAG system with orchestrator, hybrid retrieval, tool routing, and feedback loop.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Vector + graph + image</span><span class="chip">Tool routing</span><span class="chip">Reflection loop</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="agrag-chatbot">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">CCIL</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">ChampIQ / CheckoutChamp Agent</h3>
+            <p class="mt-2 text-slate-600">Multi-agent conversational analytics and operations layer over CheckoutChamp APIs using Gemini, MCP, and LangGraph.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">70+ MCP API tools</span><span class="chip">Approval gates</span><span class="chip">SSE streaming</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="ccil-champiq">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">LLMOps</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">LLM AI Router</h3>
+            <p class="mt-2 text-slate-600">Dynamic model-routing engine selecting providers by cost, speed, and quality with guardrails and observability.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Cost-aware routing</span><span class="chip">Caching + fallbacks</span><span class="chip">Provider orchestration</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="llm-ai-router">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">AI Product Compass</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">AI Product Copilot</h3>
+            <p class="mt-2 text-slate-600">AI platform for product teams covering PRDs, prioritization, GTM planning, and PM coaching workflows.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">PRD generation</span><span class="chip">Prioritization workflows</span><span class="chip">GTM planning</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="ai-product-copilot">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">WhyWeDecided</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">Meeting Journal</h3>
+            <p class="mt-2 text-slate-600">Local-first desktop meeting intelligence app for recording, summary, action extraction, and decision memory.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Transcription + summaries</span><span class="chip">Action extraction</span><span class="chip">Searchable memory</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="meeting-journal">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">Issue0</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">Issue0 Studio</h3>
+            <p class="mt-2 text-slate-600">Agentic QA platform for intent-based, self-healing automation and resilient Playwright test generation.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Intent-driven testing</span><span class="chip">Playwright automation</span><span class="chip">MCP workflows</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="issue0-studio">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">DesignMaster</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">Visual AI Re-Imaginer</h3>
+            <p class="mt-2 text-slate-600">Structured website reconstruction and AI editing workflow with safe normalization and clean export-ready code.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Safe normalization</span><span class="chip">Live iframe editing</span><span class="chip">ZIP export</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="designmaster">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">Llama RAG</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">Llama RAG Advanced</h3>
+            <p class="mt-2 text-slate-600">Advanced PDF RAG prototype using local Llama inference with retrieval quality optimization pipeline.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">4-bit local inference</span><span class="chip">Reranking pipeline</span><span class="chip">Grounded Q&A</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="llama-rag-advanced">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">Model Training</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">SLM Self-Supervised</h3>
+            <p class="mt-2 text-slate-600">From-scratch next-token language model training experiment using custom PyTorch loops.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Causal masking</span><span class="chip">Transformer internals</span><span class="chip">Training loops</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="slm-self-supervised">Read case study</button></div>
+          </article>
+
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 flex flex-col shadow-sm">
+            <div class="flex justify-between items-start"><p class="text-accent-600 uppercase tracking-wider text-sm font-bold">Model Adaptation</p><span class="text-slate-400 text-2xl">›</span></div>
+            <h3 class="text-3xl font-black tracking-tight text-slate-900 mt-1">SLM Instruction FT</h3>
+            <p class="mt-2 text-slate-600">Instruction-style fine-tuning workflow for compact transformer models on structured Q&A data.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Instruction tuning</span><span class="chip">Target masking</span><span class="chip">Inference checks</span></div>
+            <div class="mt-auto pt-5 border-t border-slate-200"><button class="case-open text-accent-600 font-semibold underline underline-offset-2" type="button" data-case="slm-instruction-ft">Read case study</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="side-projects" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">Side Projects</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">Things I&apos;ve shipped.</h2>
+        <p class="text-slate-600 mt-3 max-w-3xl">Products built end-to-end using AI tools, all tied to real user workflows.</p>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <p class="text-6xl font-black text-accent-500 tracking-tight">11+</p>
+            <p class="text-slate-600 font-medium">featured AI builds</p>
+            <h3 class="text-2xl font-black tracking-tight text-slate-900 mt-3">Issue0 Studio</h3>
+            <p class="text-slate-600 mt-2">Agentic QA platform for intent-based, self-healing automation and resilient Playwright test generation workflows.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Next.js 15</span><span class="chip">Playwright</span><span class="chip">MCP</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <p class="text-6xl font-black text-accent-500 tracking-tight">3</p>
+            <p class="text-slate-600 font-medium">model-training notebooks</p>
+            <h3 class="text-2xl font-black tracking-tight text-slate-900 mt-3">SLM + Advanced RAG</h3>
+            <p class="text-slate-600 mt-2">Self-supervised training, instruction fine-tuning, and retrieval optimization over local Llama inference.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">PyTorch</span><span class="chip">Transformers</span><span class="chip">Llama 3.2 (4-bit)</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <p class="text-6xl font-black text-accent-500 tracking-tight">1</p>
+            <p class="text-slate-600 font-medium">desktop intelligence app</p>
+            <h3 class="text-2xl font-black tracking-tight text-slate-900 mt-3">Meeting Journal</h3>
+            <p class="text-slate-600 mt-2">Local-first meeting intelligence product for recording, transcription, summary, action extraction, and searchable decision memory.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="chip">Electron</span><span class="chip">SQLite</span><span class="chip">Gemini</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">Skills</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">Product + AI execution stack.</h2>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">Product Management</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">0-to-1 Product Development</span><span class="chip">Roadmap Ownership</span><span class="chip">PRD &amp; Problem Framing</span><span class="chip">GTM Strategy</span><span class="chip">Pricing</span><span class="chip">OKR / KPI Design</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">Discovery &amp; PM Research</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">Customer Interviews</span><span class="chip">Journey Mapping</span><span class="chip">Usability Testing</span><span class="chip">Experiment Design</span><span class="chip">Funnel Analysis</span><span class="chip">Cross-functional Alignment</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">GenAI &amp; LLM Engineering</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">OpenAI GPT-4/4o</span><span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">Llama 3.2</span><span class="chip">Tool Calling</span><span class="chip">Multimodal AI</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">LLMOps &amp; Reliability</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">Dynamic Routing</span><span class="chip">Caching</span><span class="chip">Retries + Fallbacks</span><span class="chip">Confidence Scoring</span><span class="chip">Hallucination Mitigation</span><span class="chip">Langfuse</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">RAG &amp; Knowledge Systems</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">Hybrid Retrieval</span><span class="chip">Vector + Graph + Metadata</span><span class="chip">Query Rewriting</span><span class="chip">Reranking</span><span class="chip">Semantic Memory</span><span class="chip">Audit Trails</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">Model Training</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">PyTorch</span><span class="chip">Hugging Face</span><span class="chip">Self-Supervised Training</span><span class="chip">Instruction FT</span><span class="chip">Transformer Internals</span><span class="chip">4-bit Quantization</span></div>
+          </article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm md:col-span-2 xl:col-span-1">
+            <h3 class="text-lg font-black uppercase tracking-wide text-slate-900 mb-3">Full-Stack AI Delivery</h3>
+            <div class="flex flex-wrap gap-2"><span class="chip">Python + FastAPI</span><span class="chip">Node.js + Bun + Hono</span><span class="chip">Next.js + React + TypeScript</span><span class="chip">MongoDB + Neo4j + PostgreSQL</span><span class="chip">Redis + SQLite + Qdrant/LanceDB</span><span class="chip">Docker + Celery + S3</span></div>
+          </article>
+        </div>
+
+        <article class="mt-6 rounded-2xl border border-slate-300 bg-white/60 p-6 shadow-sm">
+          <h3 class="text-sm font-black uppercase tracking-[0.12em] text-slate-900 mb-4">Education</h3>
+          <div class="space-y-4">
+            <div class="grid sm:grid-cols-[1fr_auto] gap-2 border-b border-slate-200 pb-3">
+              <div>
+                <p class="text-xl font-bold text-slate-900">Postgraduate Studies in Computer Applications</p>
+                <p class="text-slate-600">Punjab Technical University</p>
+              </div>
+              <p class="text-slate-500 font-semibold">As per CV</p>
+            </div>
+            <div class="grid sm:grid-cols-[1fr_auto] gap-2">
+              <div>
+                <p class="text-xl font-bold text-slate-900">Undergraduate Studies in Computer Applications</p>
+                <p class="text-slate-600">Punjab Technical University</p>
+                <p class="text-accent-600 font-medium">Certifications: Bright Idea Award (2024), Enterprise Agile, Product &amp; Python tracks</p>
+              </div>
+              <p class="text-slate-500 font-semibold">As per CV</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="beyond-product" class="border-b border-slate-300 bg-slate-100 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-xs sm:text-sm font-bold">Beyond Product</p>
+        <h2 class="text-slate-900 font-black tracking-tight text-4xl sm:text-5xl mt-2">From AI experiments to production systems.</h2>
+        <p class="text-slate-600 mt-3 max-w-3xl">I help teams move from demos to reliable AI products with lower operational cost, stronger governance, and measurable business outcomes.</p>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 text-center shadow-sm"><p class="text-6xl font-black text-accent-500">50%</p><p class="text-slate-600 mt-1">Reduction in LLM drift/safety incidents via routing and monitoring controls.</p></article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 text-center shadow-sm"><p class="text-6xl font-black text-accent-500">35%</p><p class="text-slate-600 mt-1">Improvement in resume parsing accuracy for AI-assisted recruitment workflows.</p></article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 text-center shadow-sm"><p class="text-6xl font-black text-accent-500">40%</p><p class="text-slate-600 mt-1">Faster onboarding from LLM-powered automation with guardrails and PII-aware design.</p></article>
+          <article class="rounded-2xl border border-slate-300 bg-white/60 p-6 text-center shadow-sm"><p class="text-6xl font-black text-accent-500">150+</p><p class="text-slate-600 mt-1">PMs mentored across coaching and portfolio-review programs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="grid-bg-contact border-b border-slate-800/80 py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <p class="text-accent-500 uppercase tracking-[0.14em] text-sm font-bold">Let&apos;s Work Together</p>
+        <h2 class="text-white font-black tracking-tight leading-[0.98] text-5xl sm:text-6xl lg:text-7xl mt-3">Let&apos;s build AI <span class="text-accent-500 block">that works in production.</span></h2>
+        <p class="text-slate-300 mt-6 max-w-3xl mx-auto text-lg leading-relaxed">If you are hiring for Gen AI, LLMOps, or Applied AI engineering, I would be glad to connect and discuss how I can help your team ship reliably.</p>
+        <div class="flex flex-wrap justify-center gap-3 mt-8">
+          <a href="mailto:iabhisekbosepm@gmail.com" class="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-accent-500 to-accent-600 shadow-glow text-white px-7 py-3.5 font-semibold min-w-64">Contact Me →</a>
+          <a href="https://www.linkedin.com/in/abhisek-bose" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full border border-slate-500 bg-slate-700/20 text-slate-100 px-7 py-3.5 font-semibold min-w-64 hover:bg-slate-700/35 transition">LinkedIn ↗</a>
+        </div>
+        <div class="mt-10 pt-6 border-t border-slate-700/70 text-slate-400 text-sm sm:text-base flex flex-wrap justify-center gap-2 sm:gap-4">
+          <span>Gen AI Engineering</span><span>·</span><span>LLMOps Engineering</span><span>·</span><span>Applied AI Engineering</span><span>·</span><span>Open to Remote / Global Roles</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-slate-950 border-t border-slate-800 py-10 text-center">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <p class="text-slate-400 mb-5">Made with curiosity and love by Abhisek</p>
+      <div class="space-y-1 text-slate-400 mb-5">
+        <strong class="text-slate-300">Write</strong>
+        <div><a class="text-accent-400 hover:text-accent-300" href="mailto:iabhisekbosepm@gmail.com">iabhisekbosepm@gmail.com</a></div>
+      </div>
+      <div class="space-y-2 text-slate-400">
+        <strong class="text-slate-300">Follow</strong>
+        <div class="flex justify-center gap-2 flex-wrap">
+          <a class="px-3 py-1.5 rounded-full border border-slate-700 text-slate-300 hover:bg-slate-800 transition" href="https://www.linkedin.com/in/abhisek-bose" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="px-3 py-1.5 rounded-full border border-slate-700 text-slate-300 hover:bg-slate-800 transition" href="#" aria-label="Instagram placeholder">Instagram</a>
+          <a class="px-3 py-1.5 rounded-full border border-slate-700 text-slate-300 hover:bg-slate-800 transition" href="#" aria-label="YouTube placeholder">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed inset-0 z-50 hidden items-center justify-center p-4" id="case-modal" aria-hidden="true">
+    <div class="absolute inset-0 bg-slate-950/65 backdrop-blur-sm" data-close-modal></div>
+    <div class="relative w-full max-w-3xl max-h-[86vh] overflow-auto modal-scrollbar rounded-2xl border border-slate-300 bg-slate-50 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 p-5 sm:p-6 border-b border-slate-200">
+        <div>
+          <p class="text-accent-600 uppercase tracking-[0.08em] text-sm font-bold" id="case-modal-company">Company</p>
+          <h3 class="text-3xl sm:text-4xl font-black tracking-tight text-slate-900" id="case-modal-title">Case Study</h3>
+        </div>
+        <button class="size-9 rounded-full border border-slate-300 text-slate-600 hover:bg-slate-200 transition" type="button" data-close-modal aria-label="Close case study">×</button>
+      </div>
+      <div class="p-5 sm:p-6">
+        <div class="flex flex-wrap gap-2" id="case-modal-chips"></div>
+        <div class="mt-5 space-y-4" id="case-modal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const sections = [...document.querySelectorAll('main section')];
+    const navLinks = [...document.querySelectorAll('#menu a')];
+
+    const activeObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        navLinks.forEach((a) => a.classList.toggle('bg-white/10', a.getAttribute('href') === `#${id}`));
+        navLinks.forEach((a) => a.classList.toggle('text-white', a.getAttribute('href') === `#${id}`));
+      });
+    }, { threshold: 0.48 });
+
+    sections.forEach((sec) => activeObserver.observe(sec));
+
+    const caseStudies = {
+      cortexbrain: {
+        company: 'Compliance Brain',
+        title: 'CortexBrain',
+        chips: ['Audit-ready AI', 'Confidence gating', 'Versioned corrections'],
+        sections: [
+          { heading: 'Context', copy: 'Enterprise teams needed an AI knowledge system that could retain memory while staying transparent and reviewable.' },
+          { heading: 'Problem', copy: 'Conventional assistants lacked correction persistence, confidence controls, and traceable decision history.' },
+          { heading: 'Approach', copy: 'Built a Cognee-based architecture with revision-safe updates, confidence-gated responses, and auditable retrieval traces.' },
+          { heading: 'Impact', copy: 'Enabled governance-first AI adoption with stronger trust and full auditability for compliance-heavy workflows.' }
+        ]
+      },
+      'agrag-chatbot': {
+        company: 'AgRAG',
+        title: 'Agentic RAG Chatbot',
+        chips: ['Vector + graph + image', 'Tool routing', 'Reflection loop'],
+        sections: [
+          { heading: 'Context', copy: 'Teams needed grounded answers from mixed knowledge sources including documents, images, and graph relations.' },
+          { heading: 'Problem', copy: 'Single-retrieval pipelines missed context depth, causing weak grounding on complex enterprise questions.' },
+          { heading: 'Approach', copy: 'Implemented orchestrated hybrid retrieval, multimodal indexing, tool routing, semantic caching, and feedback loops.' },
+          { heading: 'Impact', copy: 'Delivered higher-faithfulness enterprise answers and better reliability for knowledge-heavy decision workflows.' }
+        ]
+      },
+      'ccil-champiq': {
+        company: 'CCIL / CheckoutChamp',
+        title: 'ChampIQ / CheckoutChamp Agent',
+        chips: ['70+ MCP API tools', 'Approval gates', 'SSE streaming'],
+        sections: [
+          { heading: 'Context', copy: 'Operators needed fast conversational access to CheckoutChamp analytics and operations without manual API handling.' },
+          { heading: 'Problem', copy: 'Raw endpoint usage was high-friction and risky for write operations, with weak operational traceability.' },
+          { heading: 'Approach', copy: 'Built LangGraph specialist agents over 70+ MCP tools with approval gates for mutations and Langfuse observability.' },
+          { heading: 'Impact', copy: 'Turned fragmented API operations into a safe AI operator workflow for faster execution and better control.' }
+        ]
+      },
+      'llm-ai-router': {
+        company: 'LLMOps',
+        title: 'LLM AI Router',
+        chips: ['Cost-aware routing', 'Caching + fallbacks', 'Provider orchestration'],
+        sections: [
+          { heading: 'Context', copy: 'Production workloads needed dynamic model selection across providers based on changing query complexity.' },
+          { heading: 'Problem', copy: 'Static model assignment produced unnecessary cost spikes and inconsistent latency-quality behavior.' },
+          { heading: 'Approach', copy: 'Implemented policy-driven routing with retries, fallback chains, caching, and quality metrics.' },
+          { heading: 'Impact', copy: 'Improved spend control and response consistency while preserving quality for real traffic patterns.' }
+        ]
+      },
+      'ai-product-copilot': {
+        company: 'AI Product Compass',
+        title: 'AI Product Copilot',
+        chips: ['PRD generation', 'Prioritization workflows', 'GTM planning'],
+        sections: [
+          { heading: 'Context', copy: 'Product teams needed faster and more structured outputs across strategy, planning, and documentation.' },
+          { heading: 'Problem', copy: 'PM documentation and prioritization work was repetitive, inconsistent, and hard to scale across teams.' },
+          { heading: 'Approach', copy: 'Built AI-assisted workflows for PRDs, prioritization frameworks, GTM artifacts, and coaching prompts.' },
+          { heading: 'Impact', copy: 'Reduced strategy-document turnaround time and improved consistency in product decision workflows.' }
+        ]
+      },
+      'meeting-journal': {
+        company: 'WhyWeDecided',
+        title: 'Meeting Journal',
+        chips: ['Transcription + summaries', 'Action extraction', 'Searchable meeting memory'],
+        sections: [
+          { heading: 'Context', copy: 'Teams needed a privacy-first way to preserve decision context from recurring meetings.' },
+          { heading: 'Problem', copy: 'Meeting knowledge stayed fragmented across notes, chats, and memory, reducing execution clarity.' },
+          { heading: 'Approach', copy: 'Built a local-first desktop workflow for recording, transcription, summaries, action extraction, and searchable memory.' },
+          { heading: 'Impact', copy: 'Improved team follow-through by converting conversations into structured and retrievable execution knowledge.' }
+        ]
+      },
+      'issue0-studio': {
+        company: 'Issue0',
+        title: 'Issue0 Studio',
+        chips: ['Intent-driven testing', 'Playwright automation', 'MCP workflows'],
+        sections: [
+          { heading: 'Context', copy: 'QA teams needed automation that survives UI changes without constant manual script maintenance.' },
+          { heading: 'Problem', copy: 'Traditional UI tests were brittle and expensive to maintain across frequent frontend iterations.' },
+          { heading: 'Approach', copy: 'Built intent-based agentic QA generation using Playwright and MCP-supported workflows for resilient automation.' },
+          { heading: 'Impact', copy: 'Reduced flaky test maintenance and improved release confidence with self-healing automation strategies.' }
+        ]
+      },
+      designmaster: {
+        company: 'DesignMaster',
+        title: 'Visual AI Re-Imaginer & Editor',
+        chips: ['Safe normalization', 'Live iframe editing', 'ZIP export pipeline'],
+        sections: [
+          { heading: 'Context', copy: 'Agency design teams needed rapid iteration from web references with safer transformation workflows.' },
+          { heading: 'Problem', copy: 'Manual recreation was slow, while direct cloning created legal and maintainability risk.' },
+          { heading: 'Approach', copy: 'Created Node/Express normalization plus AI editing pipeline with visual iframe editing and export-ready code.' },
+          { heading: 'Impact', copy: 'Accelerated design iteration and delivered cleaner, safer HTML/CSS/JS outputs for production handoff.' }
+        ]
+      },
+      'llama-rag-advanced': {
+        company: 'Llama RAG',
+        title: 'Llama RAG Advanced Notebook',
+        chips: ['4-bit local inference', 'Reranking pipeline', 'Grounded Q&A'],
+        sections: [
+          { heading: 'Context', copy: 'Needed a high-precision RAG flow over PDF-heavy domain knowledge using local model inference.' },
+          { heading: 'Problem', copy: 'Baseline retrieval quality was insufficient for reliable domain Q&A accuracy.' },
+          { heading: 'Approach', copy: 'Implemented query rewriting, bi-encoder retrieval, cross-encoder reranking, and grounded generation over local Llama.' },
+          { heading: 'Impact', copy: 'Demonstrated significant retrieval quality gains and stronger response faithfulness for domain-focused assistants.' }
+        ]
+      },
+      'slm-self-supervised': {
+        company: 'Model Training',
+        title: 'SLM Self-Supervised Training',
+        chips: ['Causal masking', 'Transformer internals', 'Training loops'],
+        sections: [
+          { heading: 'Context', copy: 'Built a from-scratch language modeling experiment to deepen control over training internals.' },
+          { heading: 'Problem', copy: 'API-level usage alone does not prove model-building capability or understanding of token-level mechanics.' },
+          { heading: 'Approach', copy: 'Implemented tokenizer pipelines, next-token objective, masking logic, and custom PyTorch training loops.' },
+          { heading: 'Impact', copy: 'Established practical depth in model training fundamentals beyond prompt engineering and API integration.' }
+        ]
+      },
+      'slm-instruction-ft': {
+        company: 'Model Adaptation',
+        title: 'SLM Instruction Fine-Tuning',
+        chips: ['Instruction tuning', 'Target masking', 'Inference checks'],
+        sections: [
+          { heading: 'Context', copy: 'Needed a lightweight workflow to adapt compact language models toward instruction-following behavior.' },
+          { heading: 'Problem', copy: 'Base models did not consistently follow structured user instructions across task-style prompts.' },
+          { heading: 'Approach', copy: 'Created Q&A formatting pipelines, supervised instruction fine-tuning steps, and inference validation checks.' },
+          { heading: 'Impact', copy: 'Showed practical adaptation of compact models for task-oriented instruction behavior in low-resource settings.' }
+        ]
+      }
+    };
+
+    const caseModal = document.getElementById('case-modal');
+    const caseModalCompany = document.getElementById('case-modal-company');
+    const caseModalTitle = document.getElementById('case-modal-title');
+    const caseModalChips = document.getElementById('case-modal-chips');
+    const caseModalContent = document.getElementById('case-modal-content');
+    const caseButtons = [...document.querySelectorAll('.case-open')];
+    const closeTargets = [...document.querySelectorAll('[data-close-modal]')];
+
+    function openCaseStudy(caseId) {
+      const data = caseStudies[caseId];
+      if (!data) return;
+
+      caseModalCompany.textContent = data.company;
+      caseModalTitle.textContent = data.title;
+      caseModalChips.innerHTML = data.chips.map((chip) => `<span class="chip">${chip}</span>`).join('');
+      caseModalContent.innerHTML = data.sections.map((section) => `
+        <article>
+          <h4 class="text-xs uppercase tracking-[0.1em] font-bold text-slate-800 mb-1">${section.heading}</h4>
+          <p class="text-slate-600 leading-relaxed">${section.copy}</p>
+        </article>
+      `).join('');
+
+      caseModal.classList.remove('hidden');
+      caseModal.classList.add('flex');
+      caseModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeCaseStudy() {
+      caseModal.classList.add('hidden');
+      caseModal.classList.remove('flex');
+      caseModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    caseButtons.forEach((btn) => btn.addEventListener('click', () => openCaseStudy(btn.dataset.case)));
+    closeTargets.forEach((el) => el.addEventListener('click', closeCaseStudy));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && caseModal.classList.contains('flex')) closeCaseStudy();
+    });
+  </script>
+</body>
+</html>
